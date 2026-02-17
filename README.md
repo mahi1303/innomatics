@@ -7,6 +7,7 @@ This project presents solutions and analysis for the Logic Building Tasks comple
 
 * *Logic Building Task – 1.ipynb* – Solutions for Task 1 problems
 * *Logic Building Task – 2.ipynb* – Solutions for Task 2 problems
+* *Data Processing and Analysis Task -3.ipnb* - Solutions for Task 3 problems 
 
 **Tools Used:**
 
