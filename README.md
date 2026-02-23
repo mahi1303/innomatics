@@ -8,7 +8,8 @@ This project presents solutions and analysis for the Logic Building Tasks comple
 * *Logic Building Task – 1.ipynb* – Solutions for Task 1 problems
 * *Logic Building Task – 2.ipynb* – Solutions for Task 2 problems
 * *Data Processing and Analysis Task -3.ipnb* - Solutions for Task 3 problems
-* Function with Loops - Solutions for Task 3 problems
+* *Function with Loops -4.ipnb* - Solutions for Task 4 problems
+* *function based solving -5.ipnb* - Solutions for Task 5 problems
 
 **Tools Used:**
 
